@@ -19,7 +19,7 @@ class Defaultbutton extends StatelessWidget {
      // margin: EdgeInsets.only(left: 25, right: 25, top: 15, bottom: 15),
       child: ElevatedButton(
         onPressed: () {
-         onPressed();// Navigator.pushNamed(context, 'register');
+          onPressed();// Navigator.pushNamed(context, 'register');
         },
 
         style: ElevatedButton.styleFrom(backgroundColor:color),

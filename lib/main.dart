@@ -18,20 +18,20 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MultiBlocProvider(
       providers: blocProviders,
-     
-     child: MaterialApp(
-      builder: FToastBuilder(),
-      debugShowCheckedModeBanner: false,
-      title: 'Flutter Demo',
-      theme: ThemeData(
-       colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+    
+      child: MaterialApp(
+        builder: FToastBuilder(),
+        debugShowCheckedModeBanner: false,
+        title: 'Flutter Demo',
+        theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        ),
+        initialRoute: 'login',
+        routes: {
+          'login':(BuildContext context)=>LoginPage(),
+          'register':(BuildContext context)=>RegisterPage(),
+        },
       ),
-      initialRoute: 'login',
-     routes: {
-      'login':(BuildContext context)=>LoginPage(),
-      'register':(BuildContext context)=>RegisterPage(),
-     },
-    ),
     );
   }
 }

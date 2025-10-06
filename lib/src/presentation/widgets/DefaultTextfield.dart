@@ -6,7 +6,7 @@ class DefaultTextfield extends StatelessWidget {
   IconData icon;//propiedad IconData
   Function(String text) onChanged;
   bool obscureText; //función con párametro
- 
+
   DefaultTextfield({super.key, //constructor
     required this.label,//required = obligatorio
     required this.icon,
