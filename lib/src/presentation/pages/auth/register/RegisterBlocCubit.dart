@@ -40,7 +40,7 @@ Stream<bool> get validateForm=> Rx.combineLatest6(
     print('Password:${_passwordController.value}');
     print('ConfirmPassword:${_confirmPasswordController.value}');
     }
- 
+
 
 void changeName(String name)
 {

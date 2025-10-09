@@ -26,7 +26,7 @@ class _LoginPageState extends State<LoginPage> {
 
   @override
   Widget build(BuildContext context)//build:se construye cada control+s
-   {
+  {
     //Se inicializa _loginBlocCubit
     _loginBlocCubit = BlocProvider.of<LoginBlocCubit>(context, listen: false);
 
